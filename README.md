@@ -77,7 +77,7 @@ A robot hand that copies my hand and finger movements live. Computer vision trac
 
 ### [Fake Job Posting Detection](https://github.com/yousefbahgt/fake_job_detection)
 
-Fraud detection on 17,880 job ads where under 5% are fake. I compared TF-IDF models, ROS and SMOTE oversampling, stacking ensembles and frozen DistilBERT embeddings. The stacking ensemble reached **F1 0.850** with precision 0.950 on the test set.
+Fraud detection on 17,880 job ads where under 5% are fake, built with a team of four in eight experiments: TF-IDF models, ROS and SMOTE oversampling, stacking ensembles, frozen DistilBERT embeddings and finally DistilBERT fine-tuning. The fine-tuned model reached **F1 0.865** and ROC-AUC 0.989 on the test set.
 
 `scikit-learn` `XGBoost` `imbalanced-learn` `Transformers` `NLP`
 
