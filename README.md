@@ -65,13 +65,9 @@ Before university I finished a 5-year Advanced Technical Diploma, so I've been w
 
 ### [AI-Powered Dental Kit](https://github.com/yousefbahgt/ai-powered-dental-kit)
 
-<a href="https://github.com/yousefbahgt/ai-powered-dental-kit"><img src="https://raw.githubusercontent.com/yousefbahgt/ai-powered-dental-kit/main/docs/images/hardware/bag_annotated.jpg" width="430" align="right" alt="Inside the AI-Powered Dental Kit"></a>
-
 A portable dental unit in a carry case with AI caries screening. An Arduino Mega runs water, air, suction, a micromotor and a curing LED, with tank interlocks and an emergency stop. A USB endoscope feeds a YOLO11 detector trained on 6,313 intraoral photos, and the findings go onto a dental chart. The kit is controlled from an Android app over Bluetooth, a Flask dashboard over USB, or a foot pedal. I work on the AI side of the team (validation mAP50 about 0.87).
 
 `YOLO11` `PyTorch` `Gradio` `Arduino` `Android` `Flask`
-
-<br clear="right">
 
 ### AI Robot Arm: real-time hand mimicry
 
