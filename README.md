@@ -93,11 +93,11 @@ A LangChain LCEL pipeline with RunnableLambda that pulls structured fields (such
 
 `LangChain` `LCEL` `Prompt Engineering` `RAG` `JSON Schema`
 
-### H&M two-stage recommender (SIC8)
+### [H&M churn prediction and two-stage recommender](https://github.com/yousefbahgt/hm-intelligence-dashboard) (SIC8)
 
-Candidate generation and a learned ranker on the H&M Personalized Fashion Recommendations data, with a LightGBM churn model and a FastAPI service around the trained models. The code is private for now.
+Customer intelligence on 31.8M H&M transactions. The churn model (LightGBM, 23 features) reaches ROC-AUC 0.815 on a future snapshot of 130,967 customers. The recommender retrieves about 100 candidates per customer from purchase history, co-purchases and weekly best sellers, then ranks them with LightGBM LambdaRank, trained and tested on consecutive weeks. Over 30 ranking, retrieval and churn experiments, served through a FastAPI service and a Streamlit dashboard.
 
-`PyTorch` `LightGBM` `FastAPI` `Recommender Systems`
+`LightGBM` `PyTorch` `Learning to Rank` `FastAPI` `Streamlit` `MLflow`
 
 ### More projects
 
